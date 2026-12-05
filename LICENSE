@@ -1,21 +1,30 @@
-MIT License
+Copyright (c) 2026 Ganesh Kolekar. All rights reserved.
 
-Copyright (c) 2026 Ganesh Kolekar
+This repository is published so that its source code and documentation can be
+viewed. Publishing it does not grant any license to use it, except as stated
+below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permitted without asking:
+  - Viewing and reading the source code and documentation.
+  - Forking this repository on GitHub, as GitHub's Terms of Service allow.
+  - Running or modifying the software for personal, non-commercial evaluation
+    and learning, provided it is not distributed or deployed for others.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Requires prior written permission from the copyright holder:
+  - Any commercial use, including use in or for a product, service, business,
+    or for-profit organization, whether internal or customer-facing.
+  - Copying, distributing, sublicensing or publishing the software, its
+    documentation or its designs, in whole or in part, modified or unmodified.
+  - Creating derivative works for any purpose other than the personal,
+    non-commercial evaluation described above.
+
+To request permission, contact Ganesh Kolekar through GitHub
+(https://github.com/kganesh).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.

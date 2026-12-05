@@ -146,4 +146,8 @@ and what "done" means.
 
 ## Licence
 
-MIT. See [`LICENSE`](LICENSE).
+Copyright © 2026 Ganesh Kolekar. All rights reserved.
+
+The source is public so it can be viewed. Personal, non-commercial evaluation is
+fine; any commercial use, redistribution or derivative work needs my prior written
+permission. See [`LICENSE`](LICENSE) for the full terms.
