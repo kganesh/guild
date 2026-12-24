@@ -139,10 +139,14 @@ cd ../frontend && npm install && npm run dev
 
 ## Status
 
-Early. The shared value types, the partner protocol and the simulator skeleton are
-real; the aggregates and projections are being filled in milestone by milestone.
-See [`docs/implementation-plan.md`](docs/implementation-plan.md) for the build order
-and what "done" means.
+Early. The shared value types, the Proposal aggregate, the allocation maths, the partner
+protocol and the simulator skeleton are real and tested; persistence, the API, the
+projections and the frontend are not yet built.
+
+Work is tracked as [milestones](https://github.com/kganesh/guild/milestones) M0–M8, one
+issue per item with its acceptance criteria as a checklist.
+[`docs/implementation-plan.md`](docs/implementation-plan.md) holds the build order, the
+four invariants that define "done", and the pilot design.
 
 ## Licence
 
